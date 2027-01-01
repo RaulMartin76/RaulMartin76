@@ -2,7 +2,7 @@
 
 Socio en **VademecumHub IA Consulting SL**. Consultoría y agencia de IA, y una escuela de formación en IA para pymes y autónomos.
 
-Me ves sobre todo con: agentes e **ADE** (Agent Development Environment), orquestación con **Kiro Crew**, CLIs de IA (`agy`, `claude`, `codex`) y despliegues en la nube.
+Me ves sobre todo con: agentes y **ADE** (Agent Development Environment), orquestación con **Kiro Crew**, CLIs de IA (`agy`, `claude`, `codex`) y despliegues en la nube. uso Claude, Openai, Mistral, y mucho Gemini
 
 ![Followers](https://img.shields.io/github/followers/RaulMartin76?style=social&label=Seguidores)
 ![Repos](https://img.shields.io/badge/repos-públicos-blue)
